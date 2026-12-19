@@ -1,5 +1,38 @@
 {
  "versi": 1,
- "diperbarui": "2026-12-19T00:00:00.000Z",
- "akun": []
+ "diperbarui": "2026-12-19T11:53:47.297Z",
+ "akun": [
+  {
+   "n": "20236533",
+   "nm": "SDN MEDANKARYA I",
+   "eh": "6bff304e4ce7e6cc81ca531374a360e727c91d8060a97d553b641e344b1bbe3f",
+   "ks": "7c7e2d886ef22675e22f86cc",
+   "kh": "0710bd820884b95464f20fbe13fd403c92eebacb0592b731f88a57258e6f9b35",
+   "a": 1
+  },
+  {
+   "n": "20236534",
+   "nm": "SDN MEDANKARYA II",
+   "eh": "672a55de571ae318639b653551fda089c68779b62c00b0e48afaa3502f105b0f",
+   "ks": "5b017c4c944ae4831a667993",
+   "kh": "086899298530fa2f37b8584f30da0180802b8a359a4635b7622a1e14fd031b01",
+   "a": 1
+  },
+  {
+   "n": "20236535",
+   "nm": "SDN MEDANKARYA III",
+   "eh": "157b162fbd3d544f006b759b7ecbb88852b856c4389cabd6211f2d9cb0be3f34",
+   "ks": "f3f776db6bed9914c2fe684f",
+   "kh": "67beadd34b575850de7553431cfd8a2f84573a4d0963c141f7a6dcd80a6c174a",
+   "a": 1
+  },
+  {
+   "n": "20236536",
+   "nm": "SDN MEDANKARYA IV",
+   "eh": "5d19e0130937b06e9eddddac3845ae5cf3e5cd913438828b6d440427c52822c7",
+   "ks": "2c7febc8816e48eb7020d184",
+   "kh": "2883b2e32304df067b63f02f15c3f712b0566ce0fafecfae196e9540c073fe93",
+   "a": 1
+  }
+ ]
 }
