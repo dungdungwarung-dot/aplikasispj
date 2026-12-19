@@ -1,0 +1,19 @@
+{
+  "name": "Aplikasi SPJ Sekolah",
+  "short_name": "SPJ Sekolah",
+  "description": "Aplikasi SPJ sekolah: BKU, kuitansi, honor/tukang, dan perjalanan dinas. Berjalan offline.",
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "lang": "id",
+  "background_color": "#1e3a8a",
+  "theme_color": "#1e3a8a",
+  "categories": ["education", "productivity"],
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
