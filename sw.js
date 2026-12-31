@@ -1,6 +1,6 @@
 /* Service worker Aplikasi SPJ Sekolah — membuat aplikasi bisa dibuka offline.
    VERSI berubah otomatis setiap index.html diperbarui, sehingga perangkat mengambil versi baru. */
-const VERSI = 'spj-69f51417e3';
+const VERSI = 'spj-d6d5c0f03c';
 const ASET = ['./', 'index.html', 'manifest.webmanifest', 'icon-192.png', 'icon-512.png', 'icon-maskable-512.png', 'icon-180.png'];
 
 self.addEventListener('install', e => {
