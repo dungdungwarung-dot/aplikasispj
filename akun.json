@@ -1,7 +1,73 @@
 {
  "versi": 1,
- "diperbarui": "2026-12-19T12:01:58.343Z",
+ "diperbarui": "2026-12-31T03:27:26.586Z",
  "akun": [
+  {
+   "n": "*",
+   "nm": "OPS Tirtajaya",
+   "eh": "b5d6c8704d257665924a7ceac9532dc007c9aab531b0e69d8931114348e00eec",
+   "ks": "dd95552fc681d8a5e8056045",
+   "kh": "702bfbd9613a0064c6c110542a50cc6c628e091f2d30d20c38c4e9f1782a9c59",
+   "a": 1,
+   "ss": [
+    {
+     "n": "20236533",
+     "nm": "SDN MEDANKARYA I"
+    },
+    {
+     "n": "20236534",
+     "nm": "SDN MEDANKARYA II"
+    },
+    {
+     "n": "20236535",
+     "nm": "SDN MEDANKARYA III"
+    },
+    {
+     "n": "20236536",
+     "nm": "SDN MEDANKARYA IV"
+    },
+    {
+     "n": "20236710",
+     "nm": "SDN PISANGSAMBO III"
+    },
+    {
+     "n": "20236805",
+     "nm": "SDN SABAJAYA III"
+    },
+    {
+     "n": "20236851",
+     "nm": "SDN SRIJAYA III"
+    },
+    {
+     "n": "20236852",
+     "nm": "SDN SRIKAMULYAN I"
+    },
+    {
+     "n": "20236912",
+     "nm": "SDN SUMURLABAN I"
+    },
+    {
+     "n": "20236930",
+     "nm": "SDN TAMBAKSARI I"
+    },
+    {
+     "n": "20236931",
+     "nm": "SDN TAMBAKSARI II"
+    },
+    {
+     "n": "20236332",
+     "nm": "SDN TAMBAKSARI III"
+    },
+    {
+     "n": "20236935",
+     "nm": "SDN TAMBAKSUMUR II"
+    },
+    {
+     "n": "20236938",
+     "nm": "SDN TAMBAKSUMUR IV"
+    }
+   ]
+  },
   {
    "n": "20236533",
    "nm": "SDN MEDANKARYA I",
